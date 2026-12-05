@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Tugas08_InventarisBuku/1.0.0": {
+        "runtime": {
+          "Tugas08_InventarisBuku.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Tugas08_InventarisBuku/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

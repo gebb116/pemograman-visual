@@ -1,0 +1,17 @@
+D:\Tugas08_InventarisBuku\bin\Debug\net10.0-windows\Tugas08_InventarisBuku.exe
+D:\Tugas08_InventarisBuku\bin\Debug\net10.0-windows\Tugas08_InventarisBuku.deps.json
+D:\Tugas08_InventarisBuku\bin\Debug\net10.0-windows\Tugas08_InventarisBuku.runtimeconfig.json
+D:\Tugas08_InventarisBuku\bin\Debug\net10.0-windows\Tugas08_InventarisBuku.dll
+D:\Tugas08_InventarisBuku\bin\Debug\net10.0-windows\Tugas08_InventarisBuku.pdb
+D:\Tugas08_InventarisBuku\obj\Debug\net10.0-windows\Tugas08_InventarisBuku.Form1.resources
+D:\Tugas08_InventarisBuku\obj\Debug\net10.0-windows\Tugas08_InventarisBuku.vbproj.GenerateResource.cache
+D:\Tugas08_InventarisBuku\obj\Debug\net10.0-windows\Tugas08_InventarisBuku.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tugas08_InventarisBuku\obj\Debug\net10.0-windows\Tugas08_InventarisBuku.AssemblyInfoInputs.cache
+D:\Tugas08_InventarisBuku\obj\Debug\net10.0-windows\Tugas08_InventarisBuku.AssemblyInfo.vb
+D:\Tugas08_InventarisBuku\obj\Debug\net10.0-windows\Tugas08_InventarisBuku.vbproj.CoreCompileInputs.cache
+D:\Tugas08_InventarisBuku\obj\Debug\net10.0-windows\Tugas08_InventarisBuku.dll
+D:\Tugas08_InventarisBuku\obj\Debug\net10.0-windows\refint\Tugas08_InventarisBuku.dll
+D:\Tugas08_InventarisBuku\obj\Debug\net10.0-windows\Tugas08_InventarisBuku.pdb
+D:\Tugas08_InventarisBuku\obj\Debug\net10.0-windows\Tugas08_InventarisBuku.genruntimeconfig.cache
+D:\Tugas08_InventarisBuku\obj\Debug\net10.0-windows\ref\Tugas08_InventarisBuku.dll
+D:\Tugas08_InventarisBuku\obj\Debug\net10.0-windows\Tugas08_.EBC6EB04.Up2Date

@@ -1,0 +1,17 @@
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\bin\Debug\net10.0-windows\Tugas8_InventarisBuku.exe
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\bin\Debug\net10.0-windows\Tugas8_InventarisBuku.deps.json
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\bin\Debug\net10.0-windows\Tugas8_InventarisBuku.runtimeconfig.json
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\bin\Debug\net10.0-windows\Tugas8_InventarisBuku.dll
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\bin\Debug\net10.0-windows\Tugas8_InventarisBuku.pdb
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\obj\Debug\net10.0-windows\Tugas08_InventarisBuku.Form1.resources
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\obj\Debug\net10.0-windows\Tugas8_InventarisBuku.vbproj.GenerateResource.cache
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\obj\Debug\net10.0-windows\Tugas8_InventarisBuku.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\obj\Debug\net10.0-windows\Tugas8_InventarisBuku.AssemblyInfoInputs.cache
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\obj\Debug\net10.0-windows\Tugas8_InventarisBuku.AssemblyInfo.vb
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\obj\Debug\net10.0-windows\Tugas8_InventarisBuku.vbproj.CoreCompileInputs.cache
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\obj\Debug\net10.0-windows\Tugas8_InventarisBuku.dll
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\obj\Debug\net10.0-windows\refint\Tugas8_InventarisBuku.dll
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\obj\Debug\net10.0-windows\Tugas8_InventarisBuku.pdb
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\obj\Debug\net10.0-windows\Tugas8_InventarisBuku.genruntimeconfig.cache
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\obj\Debug\net10.0-windows\ref\Tugas8_InventarisBuku.dll
+C:\Users\Gabriel\Downloads\Tugas8_InventarisBuku\obj\Debug\net10.0-windows\Tugas8_I.E4B74DA3.Up2Date
