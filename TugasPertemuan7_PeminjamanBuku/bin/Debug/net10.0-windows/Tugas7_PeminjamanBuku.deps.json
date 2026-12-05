@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Tugas7_PeminjamanBuku/1.0.0": {
+        "runtime": {
+          "Tugas7_PeminjamanBuku.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Tugas7_PeminjamanBuku/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

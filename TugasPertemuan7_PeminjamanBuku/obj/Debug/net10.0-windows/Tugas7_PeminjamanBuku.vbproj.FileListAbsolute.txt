@@ -1,0 +1,17 @@
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\bin\Debug\net10.0-windows\Tugas7_PeminjamanBuku.exe
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\bin\Debug\net10.0-windows\Tugas7_PeminjamanBuku.deps.json
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\bin\Debug\net10.0-windows\Tugas7_PeminjamanBuku.runtimeconfig.json
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\bin\Debug\net10.0-windows\Tugas7_PeminjamanBuku.dll
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\bin\Debug\net10.0-windows\Tugas7_PeminjamanBuku.pdb
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\obj\Debug\net10.0-windows\Tugas07_PeminjamanBuku.Form1.resources
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\obj\Debug\net10.0-windows\Tugas7_PeminjamanBuku.vbproj.GenerateResource.cache
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\obj\Debug\net10.0-windows\Tugas7_PeminjamanBuku.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\obj\Debug\net10.0-windows\Tugas7_PeminjamanBuku.AssemblyInfoInputs.cache
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\obj\Debug\net10.0-windows\Tugas7_PeminjamanBuku.AssemblyInfo.vb
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\obj\Debug\net10.0-windows\Tugas7_PeminjamanBuku.vbproj.CoreCompileInputs.cache
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\obj\Debug\net10.0-windows\Tugas7_PeminjamanBuku.dll
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\obj\Debug\net10.0-windows\refint\Tugas7_PeminjamanBuku.dll
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\obj\Debug\net10.0-windows\Tugas7_PeminjamanBuku.pdb
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\obj\Debug\net10.0-windows\Tugas7_PeminjamanBuku.genruntimeconfig.cache
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\obj\Debug\net10.0-windows\ref\Tugas7_PeminjamanBuku.dll
+C:\Users\Gabriel\Downloads\Tugas7_PeminjamanBuku\obj\Debug\net10.0-windows\Tugas7_P.E790E49F.Up2Date
